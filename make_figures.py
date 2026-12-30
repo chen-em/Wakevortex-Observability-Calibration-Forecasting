@@ -67,7 +67,7 @@ def save(fig, name):
 # ----------------------------------------------------------------------------
 # Figure 1  Workflow overview (full text width)
 # ----------------------------------------------------------------------------
-def fig_framework():
+def _fig_framework_legacy():
     fig, ax = plt.subplots(figsize=(7.0, 5.15))
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 100)
@@ -350,6 +350,12 @@ def fig_framework():
             color="#666666", va="center", ha="right")
     fig.tight_layout(pad=0.15)
     save(fig, "fig1_framework.pdf")
+
+
+def fig_framework():
+    """Run the current four-module Fig. 1 generator."""
+    import runpy
+    runpy.run_path(os.path.join(HERE, "make_fig1_restructured.py"), run_name="__main__")
 
 
 # ----------------------------------------------------------------------------

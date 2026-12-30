@@ -1,8 +1,7 @@
-# Code release: Reliable Doppler-Lidar Wake-Vortex Circulation
+# Observability, calibration and conservative forecasting of aircraft wake vortex circulation from Doppler LiDAR
 
 This package contains the analysis code and derived result files accompanying
-the manuscript on Doppler-lidar wake-vortex circulation reliability,
-observability, calibration, uncertainty and safe decay envelopes.
+the manuscript of the same title.
 
 ## Contents
 
@@ -12,6 +11,7 @@ Release/
 ├── requirements.txt
 ├── run_all.py
 ├── make_figures.py
+├── make_fig1_restructured.py
 ├── scripts/
 │   ├── wp1_envelope_backtest.py
 │   ├── wp2_error_propagation.py
