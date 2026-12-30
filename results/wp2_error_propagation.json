@@ -548,7 +548,7 @@
   ],
   "observability": {
     "criterion": "O = A_comb(rc,dz,dphi,R) * Gamma / (4*pi*rc*sigma_n) >= k,  k=2.0",
-    "long_gate_asymptote": "A_boxcar ~ pi*rc/(sqrt(2)*dz)  =>  Gamma_min -> 2*sqrt(2)*k*sigma_n*dz",
+    "long_gate_asymptote": "A_boxcar ~ pi*sqrt(2)*rc/dz  =>  Gamma_min -> 2*sqrt(2)*k*sigma_n*dz",
     "Gamma_min_table": [
       {
         "sigma_n": 0.25,

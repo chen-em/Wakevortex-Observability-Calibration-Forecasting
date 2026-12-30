@@ -80,8 +80,8 @@ def a_boxcar_peak(rc, dz=DZ):
 
 
 def a_boxcar_peak_limit(rc, dz=DZ):
-    """Long-gate asymptote of a_boxcar_peak: ~ pi*rc/(sqrt(2)*dz)."""
-    return np.pi * np.asarray(rc, dtype=float) / (np.sqrt(2.0) * dz)
+    """Long-gate asymptote at b = rc: A ~ pi*sqrt(2)*rc/dz."""
+    return np.pi * np.sqrt(2.0) * np.asarray(rc, dtype=float) / dz
 
 
 def _gl_nodes(a, b, n):
@@ -322,7 +322,7 @@ def main():
         "angular_sensitivity": ang_tab,
         "observability": {
             "criterion": "O = A_comb(rc,dz,dphi,R) * Gamma / (4*pi*rc*sigma_n) >= k,  k=%.1f" % K_OBS,
-            "long_gate_asymptote": "A_boxcar ~ pi*rc/(sqrt(2)*dz)  =>  Gamma_min -> 2*sqrt(2)*k*sigma_n*dz",
+            "long_gate_asymptote": "A_boxcar ~ pi*sqrt(2)*rc/dz  =>  Gamma_min -> 2*sqrt(2)*k*sigma_n*dz",
             "Gamma_min_table": obs_tab,
             "fraction_below_threshold": obs_frac,
         },
