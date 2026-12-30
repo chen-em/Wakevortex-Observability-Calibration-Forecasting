@@ -361,8 +361,8 @@ def make_figure(out, pred, epi, ale, x, y):
 
     # (a) risk-coverage Gamma vs distance
     ax = axes[0]
-    for key, col, lab in [("Gamma", "#7b3f8c", "Circulation (correctable)"),
-                          ("distance", "#4c72b0", "Distance (non-correctable)")]:
+    for key, col, lab in [("Gamma", "#7b3f8c", "Circulation"),
+                          ("distance", "#4c72b0", "Distance")]:
         rc = out[key]["risk_coverage_epi"]
         q = [r["abstain_frac"] * 100 for r in rc]
         red = [r["mae_kept_reduction_pct"] for r in rc]
