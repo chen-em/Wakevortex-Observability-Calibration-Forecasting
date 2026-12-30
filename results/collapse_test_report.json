@@ -1,0 +1,100 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "ABLATION": {
+    "DEVICE": "auto",
+    "N_EXPERTS": 4,
+    "EPOCHS": 600,
+    "LR": 0.005,
+    "MIN_POINTS": 5,
+    "TSTAR_MAX": 2.0,
+    "N_GRID": 20
+  },
+  "n_trajectories": 215,
+  "b0_median": 58.6,
+  "collapse": {
+    "G_true": {
+      "n_curves": 214,
+      "inter_curve_MAD_over_median": 0.1037,
+      "pairwise_RMS": 0.2026,
+      "median_curve_at_grid": [
+        1.0,
+        0.994,
+        0.985,
+        0.968,
+        0.952,
+        0.931,
+        0.906,
+        0.874,
+        0.852,
+        0.824,
+        0.813,
+        0.806,
+        0.797,
+        0.776,
+        0.749,
+        0.737,
+        0.736,
+        0.728,
+        0.729,
+        0.73
+      ]
+    },
+    "G_gated": {
+      "n_curves": 213,
+      "inter_curve_MAD_over_median": 0.1039,
+      "pairwise_RMS": 0.1965,
+      "median_curve_at_grid": [
+        1.0,
+        0.989,
+        0.972,
+        0.959,
+        0.949,
+        0.934,
+        0.894,
+        0.873,
+        0.856,
+        0.828,
+        0.814,
+        0.804,
+        0.788,
+        0.772,
+        0.762,
+        0.747,
+        0.739,
+        0.735,
+        0.734,
+        0.734
+      ]
+    },
+    "G_rv": {
+      "n_curves": 215,
+      "inter_curve_MAD_over_median": 0.1447,
+      "pairwise_RMS": 0.3571,
+      "median_curve_at_grid": [
+        1.0,
+        0.991,
+        0.977,
+        0.966,
+        0.951,
+        0.939,
+        0.914,
+        0.885,
+        0.855,
+        0.835,
+        0.8,
+        0.797,
+        0.795,
+        0.774,
+        0.748,
+        0.732,
+        0.716,
+        0.717,
+        0.717,
+        0.715
+      ]
+    }
+  },
+  "gated_vs_raw_improvement_pct": 28.2,
+  "gated_minus_true_spread": 0.0002
+}

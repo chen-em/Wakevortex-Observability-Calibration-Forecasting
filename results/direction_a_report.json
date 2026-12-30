@@ -1,0 +1,107 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "ABLATION": {
+    "DEVICE": "auto",
+    "RV_VARIANT": "conv",
+    "TARGET": "distance",
+    "CORRECTION_MODEL": "linear",
+    "VOLTAGE": null,
+    "LEAVE_ONE_WIND_OUT": true,
+    "EPOCHS": 300,
+    "LR": 0.001
+  },
+  "n_samples": 1880,
+  "A1_systematic_bias": {
+    "per_wind": {
+      "-2.0": {
+        "n": 189,
+        "mean_ratio": 1.005,
+        "std_ratio": 0.019
+      },
+      "-1.0": {
+        "n": 333,
+        "mean_ratio": 1.001,
+        "std_ratio": 0.012
+      },
+      "-0.5": {
+        "n": 282,
+        "mean_ratio": 1.0,
+        "std_ratio": 0.01
+      },
+      "0.0": {
+        "n": 528,
+        "mean_ratio": 1.0,
+        "std_ratio": 0.01
+      },
+      "0.5": {
+        "n": 228,
+        "mean_ratio": 1.0,
+        "std_ratio": 0.012
+      },
+      "1.0": {
+        "n": 211,
+        "mean_ratio": 0.999,
+        "std_ratio": 0.015
+      },
+      "2.0": {
+        "n": 109,
+        "mean_ratio": 0.999,
+        "std_ratio": 0.021
+      }
+    },
+    "mean_cv_of_ratio": 0.014,
+    "systematic_bias_stable": true
+  },
+  "A2_correction": {
+    "variant": "conv",
+    "target": "distance",
+    "model": "linear",
+    "per_wind": {
+      "-2.0": {
+        "n_test": 189,
+        "raw_mae": 3.0,
+        "corrected_mae": 2.91,
+        "improvement_pct": 3.1
+      },
+      "-1.0": {
+        "n_test": 333,
+        "raw_mae": 2.42,
+        "corrected_mae": 2.42,
+        "improvement_pct": 0.2
+      },
+      "-0.5": {
+        "n_test": 282,
+        "raw_mae": 2.62,
+        "corrected_mae": 2.67,
+        "improvement_pct": -1.9
+      },
+      "0.0": {
+        "n_test": 528,
+        "raw_mae": 2.9,
+        "corrected_mae": 2.93,
+        "improvement_pct": -1.1
+      },
+      "0.5": {
+        "n_test": 228,
+        "raw_mae": 3.75,
+        "corrected_mae": 3.77,
+        "improvement_pct": -0.7
+      },
+      "1.0": {
+        "n_test": 211,
+        "raw_mae": 5.53,
+        "corrected_mae": 5.52,
+        "improvement_pct": 0.3
+      },
+      "2.0": {
+        "n_test": 109,
+        "raw_mae": 8.12,
+        "corrected_mae": 8.1,
+        "improvement_pct": 0.2
+      }
+    },
+    "mean_improvement_pct": 0.0,
+    "all_winds_improve": false
+  }
+}

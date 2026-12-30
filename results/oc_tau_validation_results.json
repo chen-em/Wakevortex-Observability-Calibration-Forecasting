@@ -1,0 +1,78 @@
+{
+  "model": "tau_obs = tau_P2P * exp(theta0 + theta_hb*h0/b0 + theta_wind*wind)",
+  "n_trajectories": 955,
+  "RSQ": 0.010816,
+  "coef_scalar": {
+    "theta0": 2.8832235958715815
+  },
+  "coef_full": {
+    "theta0": 1.4074249666820853,
+    "theta_hb": 3.586458410146394,
+    "theta_wind": -0.6526743761100517
+  },
+  "phi_median": 10.5709,
+  "log_phi_median": 2.3581,
+  "insample": {
+    "tau_P2P_baseline": {
+      "n": 955,
+      "MAPE_pct": 105.2476,
+      "MedAPE_pct": 91.0314,
+      "logMAE": 2.8695,
+      "bias_log": -2.8015,
+      "spearman": -0.563
+    },
+    "scalar_phi": {
+      "n": 955,
+      "MAPE_pct": 697.2628,
+      "MedAPE_pct": 99.2023,
+      "logMAE": 1.5691,
+      "bias_log": 0.0817,
+      "spearman": -0.563
+    },
+    "h_b_wind_phi": {
+      "n": 955,
+      "MAPE_pct": 360.589,
+      "MedAPE_pct": 86.3067,
+      "logMAE": 1.3878,
+      "bias_log": 0.0685,
+      "spearman": -0.2153
+    }
+  },
+  "insample_gain": {
+    "scalar_vs_base_logMAE": 0.4532,
+    "full_vs_scalar_logMAE": 0.1155,
+    "full_vs_base_logMAE": 0.5164
+  },
+  "loco": {
+    "tau_P2P_baseline": {
+      "n": 955,
+      "MAPE_pct": 105.2476,
+      "MedAPE_pct": 91.0314,
+      "logMAE": 2.8695,
+      "bias_log": -2.8015,
+      "spearman": -0.563
+    },
+    "scalar_phi": {
+      "n": 955,
+      "MAPE_pct": 717.2363,
+      "MedAPE_pct": 99.478,
+      "logMAE": 1.6056,
+      "bias_log": 0.0801,
+      "spearman": -0.5862
+    },
+    "h_b_wind_phi": {
+      "n": 955,
+      "MAPE_pct": 364.2942,
+      "MedAPE_pct": 85.9103,
+      "logMAE": 1.4018,
+      "bias_log": 0.0679,
+      "spearman": -0.2292
+    }
+  },
+  "loco_gain": {
+    "scalar_vs_base_logMAE": 0.4405,
+    "full_vs_scalar_logMAE": 0.1269,
+    "full_vs_base_logMAE": 0.5115
+  },
+  "verdict": "轻量 tau 修正只在对数尺度上显著改善量级偏差，但 MAPE 明显恶化且 Spearman 排序相关性仍弱；它只能作为“观测域量级校正”的补充结果，不能作为第二创新点的核心证据。"
+}

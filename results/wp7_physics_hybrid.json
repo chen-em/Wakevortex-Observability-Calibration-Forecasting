@@ -1,0 +1,525 @@
+{
+  "description": "Physics-only, ML-only and physics+ML residual calibration under leave-one-wind-out",
+  "n_samples": 1879,
+  "physics_model": {
+    "rc_nominal_m": 4.0,
+    "A_fit": 0.8916,
+    "f_core": 0.8343,
+    "B_phys": 1.0686,
+    "deployable": "uses fixed nominal rc and dz; no truth rc or truth circulation"
+  },
+  "metrics": {
+    "raw": {
+      "mean_per_wind_mae": 28.18,
+      "pooled_mae": 27.41,
+      "bias": 17.62,
+      "relative_bias_pct": 5.15,
+      "worst_wind_mae": 41.84,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 0.0,
+      "low_obs_mae": 44.92,
+      "high_obs_mae": 25.41,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 1.77,
+      "per_wind_mae": [
+        41.84,
+        25.89,
+        26.4,
+        25.99,
+        23.37,
+        25.88,
+        27.91
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "global_linear": {
+      "mean_per_wind_mae": 21.06,
+      "pooled_mae": 20.62,
+      "bias": -0.23,
+      "relative_bias_pct": -0.07,
+      "worst_wind_mae": 31.68,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 25.4,
+      "low_obs_mae": 43.72,
+      "high_obs_mae": 17.98,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.43,
+      "per_wind_mae": [
+        31.68,
+        18.62,
+        21.0,
+        20.12,
+        16.99,
+        18.72,
+        20.24
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "physics_only": {
+      "mean_per_wind_mae": 22.43,
+      "pooled_mae": 22.31,
+      "bias": -5.47,
+      "relative_bias_pct": -1.6,
+      "worst_wind_mae": 29.44,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 19.4,
+      "low_obs_mae": 37.99,
+      "high_obs_mae": 20.51,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 1.85,
+      "per_wind_mae": [
+        29.44,
+        20.51,
+        20.79,
+        23.0,
+        20.66,
+        21.34,
+        21.3
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "mlp_full": {
+      "mean_per_wind_mae": 16.01,
+      "pooled_mae": 16.14,
+      "bias": -0.07,
+      "relative_bias_pct": -0.02,
+      "worst_wind_mae": 22.07,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 43.0,
+      "low_obs_mae": 34.8,
+      "high_obs_mae": 14.0,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.49,
+      "per_wind_mae": [
+        22.07,
+        17.66,
+        18.16,
+        16.13,
+        10.51,
+        12.17,
+        15.4
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "gated_moe_wind": {
+      "mean_per_wind_mae": 18.24,
+      "pooled_mae": 17.75,
+      "bias": 1.19,
+      "relative_bias_pct": 0.35,
+      "worst_wind_mae": 29.16,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 36.0,
+      "low_obs_mae": 44.6,
+      "high_obs_mae": 14.68,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 3.04,
+      "per_wind_mae": [
+        29.16,
+        19.94,
+        17.73,
+        16.3,
+        11.24,
+        13.84,
+        19.48
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "gated_moe_nowind": {
+      "mean_per_wind_mae": 17.94,
+      "pooled_mae": 17.69,
+      "bias": -0.51,
+      "relative_bias_pct": -0.15,
+      "worst_wind_mae": 28.71,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 36.8,
+      "low_obs_mae": 40.9,
+      "high_obs_mae": 15.03,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.72,
+      "per_wind_mae": [
+        28.71,
+        16.26,
+        19.26,
+        17.38,
+        13.78,
+        13.44,
+        16.75
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "hybrid_residual": {
+      "mean_per_wind_mae": 23.48,
+      "pooled_mae": 21.47,
+      "bias": -4.01,
+      "relative_bias_pct": -1.17,
+      "worst_wind_mae": 48.24,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 20.2,
+      "low_obs_mae": 35.45,
+      "high_obs_mae": 19.87,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 1.78,
+      "per_wind_mae": [
+        48.24,
+        24.28,
+        17.42,
+        17.65,
+        12.14,
+        12.59,
+        32.02
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "rf_full": {
+      "mean_per_wind_mae": 16.16,
+      "pooled_mae": 16.04,
+      "bias": 1.7,
+      "relative_bias_pct": 0.5,
+      "worst_wind_mae": 27.54,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 43.5,
+      "low_obs_mae": 41.54,
+      "high_obs_mae": 13.12,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 3.17,
+      "per_wind_mae": [
+        27.54,
+        16.19,
+        16.55,
+        15.74,
+        11.17,
+        11.76,
+        14.19
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "hgb_full": {
+      "mean_per_wind_mae": 16.52,
+      "pooled_mae": 16.58,
+      "bias": 1.91,
+      "relative_bias_pct": 0.56,
+      "worst_wind_mae": 27.33,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 41.9,
+      "low_obs_mae": 39.01,
+      "high_obs_mae": 14.01,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.78,
+      "per_wind_mae": [
+        27.33,
+        17.28,
+        16.14,
+        16.63,
+        12.56,
+        12.24,
+        13.46
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "symbolic_oof": {
+      "mean_per_wind_mae": 18.8,
+      "pooled_mae": 18.15,
+      "bias": -0.48,
+      "relative_bias_pct": -0.14,
+      "worst_wind_mae": 29.31,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 33.9,
+      "low_obs_mae": 39.15,
+      "high_obs_mae": 15.75,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.49,
+      "per_wind_mae": [
+        29.31,
+        17.56,
+        16.52,
+        18.24,
+        13.43,
+        13.77,
+        22.78
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    },
+    "oracle_per_wind_linear": {
+      "mean_per_wind_mae": 20.14,
+      "pooled_mae": 19.77,
+      "bias": 0.0,
+      "relative_bias_pct": 0.0,
+      "worst_wind_mae": 28.75,
+      "worst_wind": -2.0,
+      "mean_relative_improvement_vs_raw_pct": 28.3,
+      "low_obs_mae": 37.18,
+      "high_obs_mae": 17.77,
+      "low_obs_fraction": 0.1027,
+      "low_high_ratio": 2.09,
+      "per_wind_mae": [
+        28.75,
+        18.92,
+        20.48,
+        19.03,
+        16.04,
+        17.87,
+        19.92
+      ],
+      "per_wind_labels": [
+        -2.0,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ]
+    }
+  },
+  "hybrid": {
+    "target": "log(G_true / G_phys)",
+    "architecture": "16-16 ReLU MLP, 5 seeds, 2000 epochs, lr=2e-3, wd=1e-5",
+    "input": "[G_phys, age, height, wind]",
+    "fit_protocol": "leave-one-wind-out"
+  },
+  "physics_rc_sensitivity": [
+    {
+      "rc_nom": 2.0,
+      "A_fit": 0.8236,
+      "f_core": 0.9504,
+      "B_phys": 0.8665,
+      "mean_per_wind_mae_physics_only": 76.07,
+      "mean_relative_improvement_vs_raw_pct": -174.5
+    },
+    {
+      "rc_nom": 3.0,
+      "A_fit": 0.863,
+      "f_core": 0.8971,
+      "B_phys": 0.962,
+      "mean_per_wind_mae_physics_only": 38.27,
+      "mean_relative_improvement_vs_raw_pct": -36.5
+    },
+    {
+      "rc_nom": 4.0,
+      "A_fit": 0.8916,
+      "f_core": 0.8343,
+      "B_phys": 1.0686,
+      "mean_per_wind_mae_physics_only": 22.43,
+      "mean_relative_improvement_vs_raw_pct": 19.4
+    },
+    {
+      "rc_nom": 5.0,
+      "A_fit": 0.9131,
+      "f_core": 0.7682,
+      "B_phys": 1.1886,
+      "mean_per_wind_mae_physics_only": 43.98,
+      "mean_relative_improvement_vs_raw_pct": -61.6
+    },
+    {
+      "rc_nom": 6.0,
+      "A_fit": 0.9295,
+      "f_core": 0.7027,
+      "B_phys": 1.3229,
+      "mean_per_wind_mae_physics_only": 72.33,
+      "mean_relative_improvement_vs_raw_pct": -166.4
+    },
+    {
+      "rc_nom": 8.0,
+      "A_fit": 0.9525,
+      "f_core": 0.5822,
+      "B_phys": 1.6361,
+      "mean_per_wind_mae_physics_only": 123.59,
+      "mean_relative_improvement_vs_raw_pct": -354.6
+    }
+  ],
+  "paired_bootstrap": {
+    "physics_only_vs_raw": {
+      "point_diff_A_minus_B": -5.749,
+      "ci95": [
+        -6.697,
+        -4.792
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "mlp_full_vs_raw": {
+      "point_diff_A_minus_B": -12.168,
+      "ci95": [
+        -13.262,
+        -11.074
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "hybrid_residual_vs_raw": {
+      "point_diff_A_minus_B": -4.704,
+      "ci95": [
+        -5.99,
+        -3.463
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "hybrid_residual_vs_physics_only": {
+      "point_diff_A_minus_B": 1.045,
+      "ci95": [
+        -0.114,
+        2.21
+      ],
+      "p_two_sided_approx": 0.075,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "hybrid_residual_vs_mlp_full": {
+      "point_diff_A_minus_B": 7.464,
+      "ci95": [
+        6.689,
+        8.228
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "hybrid_residual_vs_gated_moe_wind": {
+      "point_diff_A_minus_B": 5.237,
+      "ci95": [
+        4.114,
+        6.272
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    },
+    "physics_only_vs_global_linear": {
+      "point_diff_A_minus_B": 1.378,
+      "ci95": [
+        0.957,
+        1.772
+      ],
+      "p_two_sided_approx": 0.0,
+      "note": "positive means A has larger mean per-wind MAE than B"
+    }
+  },
+  "extra_bootstrap": {
+    "physics_only": {
+      "mae_ci": [
+        21.26,
+        23.65
+      ],
+      "vs_gated": {
+        "point_diff_A_minus_B": 4.192,
+        "ci95": [
+          3.251,
+          5.071
+        ],
+        "p_two_sided_approx": 0.0,
+        "note": "positive means A has larger mean per-wind MAE than B"
+      },
+      "vs_raw": {
+        "point_diff_A_minus_B": -5.749,
+        "ci95": [
+          -6.697,
+          -4.792
+        ],
+        "p_two_sided_approx": 0.0,
+        "note": "positive means A has larger mean per-wind MAE than B"
+      }
+    },
+    "hybrid_residual": {
+      "mae_ci": [
+        22.6,
+        24.32
+      ],
+      "vs_gated": {
+        "point_diff_A_minus_B": 5.237,
+        "ci95": [
+          4.114,
+          6.272
+        ],
+        "p_two_sided_approx": 0.0,
+        "note": "positive means A has larger mean per-wind MAE than B"
+      },
+      "vs_raw": {
+        "point_diff_A_minus_B": -4.704,
+        "ci95": [
+          -5.99,
+          -3.463
+        ],
+        "p_two_sided_approx": 0.0,
+        "note": "positive means A has larger mean per-wind MAE than B"
+      }
+    }
+  }
+}

@@ -1,0 +1,781 @@
+{
+  "description": "Long-horizon rule paired trajectory-cluster bootstrap",
+  "bootstrap_B": 3000,
+  "seed": 123,
+  "design": "resample whole trajectories (case, LID) with replacement; rules stay paired",
+  "non_inferiority_margin_logmae": 0.02,
+  "protocols": {
+    "A_midpoint": {
+      "n_traj": 833,
+      "n_cross": 424,
+      "point": {
+        "single_pt": {
+          "u5": 0.14254945558172732,
+          "logmae": 0.18913224411346502,
+          "early_release": 0.13443396226415094,
+          "n_cross": 424
+        },
+        "gate_pt": {
+          "u5": 0.22500257767011528,
+          "logmae": 0.1750962165675071,
+          "early_release": 0.23349056603773585,
+          "n_cross": 424
+        },
+        "single_env": {
+          "u5": 0.05278357763351761,
+          "logmae": 0.22828518708037818,
+          "early_release": 0.0660377358490566,
+          "n_cross": 424
+        },
+        "gate_env": {
+          "u5": 0.1053495058676543,
+          "logmae": 0.19262657807193706,
+          "early_release": 0.14386792452830188,
+          "n_cross": 424
+        },
+        "gate_flat": {
+          "u5": 0.10605042138302502,
+          "logmae": 0.18567573242205826,
+          "early_release": 0.10377358490566038,
+          "n_cross": 424
+        },
+        "gate_mix": {
+          "u5": 0.06960712366668867,
+          "logmae": 0.1877565174972829,
+          "early_release": 0.07783018867924528,
+          "n_cross": 424
+        },
+        "gate2_env": {
+          "u5": 0.09829923987381088,
+          "logmae": 0.19689399216419626,
+          "early_release": 0.14150943396226415,
+          "n_cross": 424
+        },
+        "always_hold": {
+          "u5": 0.011109335509095411,
+          "logmae": 0.21671524918237475,
+          "early_release": 0.0,
+          "n_cross": 424
+        },
+        "oracle": {
+          "u5": 0.18322327452067583,
+          "logmae": 0.1529199771142812,
+          "early_release": 0.20047169811320756,
+          "n_cross": 424
+        }
+      },
+      "rules_ci95": {
+        "single_pt": {
+          "u5": [
+            0.122,
+            0.1632
+          ],
+          "logmae": [
+            0.1794,
+            0.2
+          ],
+          "early_release": [
+            0.1035,
+            0.1678
+          ]
+        },
+        "gate_pt": {
+          "u5": [
+            0.2022,
+            0.2494
+          ],
+          "logmae": [
+            0.1652,
+            0.1861
+          ],
+          "early_release": [
+            0.1949,
+            0.275
+          ]
+        },
+        "single_env": {
+          "u5": [
+            0.0416,
+            0.0649
+          ],
+          "logmae": [
+            0.2205,
+            0.2359
+          ],
+          "early_release": [
+            0.0432,
+            0.0909
+          ]
+        },
+        "gate_env": {
+          "u5": [
+            0.09,
+            0.1217
+          ],
+          "logmae": [
+            0.1847,
+            0.2008
+          ],
+          "early_release": [
+            0.1122,
+            0.1787
+          ]
+        },
+        "gate_flat": {
+          "u5": [
+            0.0893,
+            0.1241
+          ],
+          "logmae": [
+            0.1779,
+            0.1937
+          ],
+          "early_release": [
+            0.0764,
+            0.1339
+          ]
+        },
+        "gate_mix": {
+          "u5": [
+            0.0565,
+            0.0843
+          ],
+          "logmae": [
+            0.18,
+            0.1959
+          ],
+          "early_release": [
+            0.0541,
+            0.1051
+          ]
+        },
+        "gate2_env": {
+          "u5": [
+            0.0834,
+            0.114
+          ],
+          "logmae": [
+            0.1887,
+            0.2048
+          ],
+          "early_release": [
+            0.1101,
+            0.1763
+          ]
+        },
+        "always_hold": {
+          "u5": [
+            0.006,
+            0.0173
+          ],
+          "logmae": [
+            0.2096,
+            0.224
+          ],
+          "early_release": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle": {
+          "u5": [
+            0.1627,
+            0.2052
+          ],
+          "logmae": [
+            0.1433,
+            0.1637
+          ],
+          "early_release": [
+            0.1655,
+            0.2382
+          ]
+        }
+      },
+      "paired": {
+        "gate_mix_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0729,
+            "ci95": [
+              -0.0951,
+              -0.0503
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.0014,
+            "ci95": [
+              -0.0085,
+              0.0053
+            ],
+            "p_two_sided_approx": 0.712,
+            "one_sided_95_upper": 0.0043,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.0566,
+            "ci95": [
+              -0.0981,
+              -0.0146
+            ],
+            "p_two_sided_approx": 0.01
+          }
+        },
+        "gate_mix_minus_gate_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.1554,
+            "ci95": [
+              -0.1756,
+              -0.1373
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0127,
+            "ci95": [
+              0.0058,
+              0.0187
+            ],
+            "p_two_sided_approx": 0.0007,
+            "one_sided_95_upper": 0.0178,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.1557,
+            "ci95": [
+              -0.1911,
+              -0.1224
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_pt_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": 0.0825,
+            "ci95": [
+              0.0679,
+              0.0986
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.014,
+            "ci95": [
+              -0.018,
+              -0.01
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": -0.0106,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0991,
+            "ci95": [
+              0.0726,
+              0.1286
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_mix_minus_always_hold": {
+          "u5": {
+            "point_diff_A_minus_B": 0.0585,
+            "ci95": [
+              0.0468,
+              0.0718
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.029,
+            "ci95": [
+              -0.033,
+              -0.025
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": -0.0257,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0778,
+            "ci95": [
+              0.0541,
+              0.1051
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_mix_minus_oracle": {
+          "u5": {
+            "point_diff_A_minus_B": -0.1136,
+            "ci95": [
+              -0.1354,
+              -0.0918
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0348,
+            "ci95": [
+              0.0277,
+              0.0414
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": 0.0404,
+            "non_inferior_at_margin_0p02": false
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.1226,
+            "ci95": [
+              -0.162,
+              -0.0853
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "single_env_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0898,
+            "ci95": [
+              -0.105,
+              -0.0747
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0392,
+            "ci95": [
+              0.031,
+              0.0464
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": 0.0452,
+            "non_inferior_at_margin_0p02": false
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.0684,
+            "ci95": [
+              -0.0985,
+              -0.038
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_env_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0372,
+            "ci95": [
+              -0.0561,
+              -0.0172
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0035,
+            "ci95": [
+              -0.005,
+              0.0112
+            ],
+            "p_two_sided_approx": 0.408,
+            "one_sided_95_upper": 0.0101,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0094,
+            "ci95": [
+              -0.0296,
+              0.0494
+            ],
+            "p_two_sided_approx": 0.69
+          }
+        }
+      }
+    },
+    "B_tstar1p5": {
+      "n_traj": 669,
+      "n_cross": 340,
+      "point": {
+        "single_pt": {
+          "u5": 0.11325822076943153,
+          "logmae": 0.1978955302478564,
+          "early_release": 0.014705882352941176,
+          "n_cross": 340
+        },
+        "gate_pt": {
+          "u5": 0.15462979110572442,
+          "logmae": 0.1784563371616848,
+          "early_release": 0.09705882352941177,
+          "n_cross": 340
+        },
+        "single_env": {
+          "u5": 0.059785393978219095,
+          "logmae": 0.24111521038125383,
+          "early_release": 0.0058823529411764705,
+          "n_cross": 340
+        },
+        "gate_env": {
+          "u5": 0.08587620724884883,
+          "logmae": 0.20647559759687725,
+          "early_release": 0.05588235294117647,
+          "n_cross": 340
+        },
+        "gate_flat": {
+          "u5": 0.08885761277749227,
+          "logmae": 0.18845643947269958,
+          "early_release": 0.08529411764705883,
+          "n_cross": 340
+        },
+        "gate_mix": {
+          "u5": 0.057704569884386346,
+          "logmae": 0.19622711664011513,
+          "early_release": 0.052941176470588235,
+          "n_cross": 340
+        },
+        "gate2_env": {
+          "u5": 0.08270333793248173,
+          "logmae": 0.2126796525292238,
+          "early_release": 0.05588235294117647,
+          "n_cross": 340
+        },
+        "always_hold": {
+          "u5": 0.016168410563029395,
+          "logmae": 0.2211216328967535,
+          "early_release": 0.0,
+          "n_cross": 340
+        },
+        "oracle": {
+          "u5": 0.13162729900536896,
+          "logmae": 0.1467345816817332,
+          "early_release": 0.06764705882352941,
+          "n_cross": 340
+        }
+      },
+      "rules_ci95": {
+        "single_pt": {
+          "u5": [
+            0.0921,
+            0.1359
+          ],
+          "logmae": [
+            0.1892,
+            0.207
+          ],
+          "early_release": [
+            0.003,
+            0.0284
+          ]
+        },
+        "gate_pt": {
+          "u5": [
+            0.1316,
+            0.1792
+          ],
+          "logmae": [
+            0.1679,
+            0.1904
+          ],
+          "early_release": [
+            0.0676,
+            0.1299
+          ]
+        },
+        "single_env": {
+          "u5": [
+            0.0452,
+            0.0751
+          ],
+          "logmae": [
+            0.2322,
+            0.2506
+          ],
+          "early_release": [
+            0.0,
+            0.0149
+          ]
+        },
+        "gate_env": {
+          "u5": [
+            0.0685,
+            0.1039
+          ],
+          "logmae": [
+            0.1959,
+            0.2177
+          ],
+          "early_release": [
+            0.0334,
+            0.0806
+          ]
+        },
+        "gate_flat": {
+          "u5": [
+            0.0716,
+            0.107
+          ],
+          "logmae": [
+            0.1777,
+            0.2007
+          ],
+          "early_release": [
+            0.057,
+            0.1166
+          ]
+        },
+        "gate_mix": {
+          "u5": [
+            0.0437,
+            0.0728
+          ],
+          "logmae": [
+            0.1863,
+            0.2065
+          ],
+          "early_release": [
+            0.0312,
+            0.0778
+          ]
+        },
+        "gate2_env": {
+          "u5": [
+            0.066,
+            0.1001
+          ],
+          "logmae": [
+            0.2021,
+            0.2243
+          ],
+          "early_release": [
+            0.0334,
+            0.0806
+          ]
+        },
+        "always_hold": {
+          "u5": [
+            0.0081,
+            0.0254
+          ],
+          "logmae": [
+            0.213,
+            0.2295
+          ],
+          "early_release": [
+            0.0,
+            0.0
+          ]
+        },
+        "oracle": {
+          "u5": [
+            0.1114,
+            0.1541
+          ],
+          "logmae": [
+            0.1384,
+            0.1552
+          ],
+          "early_release": [
+            0.0423,
+            0.0952
+          ]
+        }
+      },
+      "paired": {
+        "gate_mix_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0556,
+            "ci95": [
+              -0.0772,
+              -0.0349
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.0017,
+            "ci95": [
+              -0.0082,
+              0.0051
+            ],
+            "p_two_sided_approx": 0.6227,
+            "one_sided_95_upper": 0.004,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0382,
+            "ci95": [
+              0.0141,
+              0.0639
+            ],
+            "p_two_sided_approx": 0.0013
+          }
+        },
+        "gate_mix_minus_gate_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0969,
+            "ci95": [
+              -0.1154,
+              -0.0794
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0178,
+            "ci95": [
+              0.0124,
+              0.023
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": 0.0221,
+            "non_inferior_at_margin_0p02": false
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.0441,
+            "ci95": [
+              -0.0669,
+              -0.025
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_pt_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": 0.0414,
+            "ci95": [
+              0.0249,
+              0.0572
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.0194,
+            "ci95": [
+              -0.026,
+              -0.0117
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": -0.0132,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0824,
+            "ci95": [
+              0.0543,
+              0.1136
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_mix_minus_always_hold": {
+          "u5": {
+            "point_diff_A_minus_B": 0.0415,
+            "ci95": [
+              0.0304,
+              0.0534
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": -0.0249,
+            "ci95": [
+              -0.0312,
+              -0.0183
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": -0.0193,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0529,
+            "ci95": [
+              0.0312,
+              0.0778
+            ],
+            "p_two_sided_approx": 0.0
+          }
+        },
+        "gate_mix_minus_oracle": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0739,
+            "ci95": [
+              -0.0936,
+              -0.0563
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0495,
+            "ci95": [
+              0.0435,
+              0.056
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": 0.055,
+            "non_inferior_at_margin_0p02": false
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.0147,
+            "ci95": [
+              -0.0402,
+              0.0117
+            ],
+            "p_two_sided_approx": 0.312
+          }
+        },
+        "single_env_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0535,
+            "ci95": [
+              -0.0675,
+              -0.0411
+            ],
+            "p_two_sided_approx": 0.0
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0432,
+            "ci95": [
+              0.0375,
+              0.0485
+            ],
+            "p_two_sided_approx": 0.0,
+            "one_sided_95_upper": 0.0477,
+            "non_inferior_at_margin_0p02": false
+          },
+          "early_release": {
+            "point_diff_A_minus_B": -0.0088,
+            "ci95": [
+              -0.0212,
+              0.003
+            ],
+            "p_two_sided_approx": 0.2373
+          }
+        },
+        "gate_env_minus_single_pt": {
+          "u5": {
+            "point_diff_A_minus_B": -0.0274,
+            "ci95": [
+              -0.0446,
+              -0.0111
+            ],
+            "p_two_sided_approx": 0.002
+          },
+          "logmae": {
+            "point_diff_A_minus_B": 0.0086,
+            "ci95": [
+              0.0014,
+              0.0156
+            ],
+            "p_two_sided_approx": 0.018,
+            "one_sided_95_upper": 0.0146,
+            "non_inferior_at_margin_0p02": true
+          },
+          "early_release": {
+            "point_diff_A_minus_B": 0.0412,
+            "ci95": [
+              0.0171,
+              0.0665
+            ],
+            "p_two_sided_approx": 0.0007
+          }
+        }
+      }
+    }
+  }
+}

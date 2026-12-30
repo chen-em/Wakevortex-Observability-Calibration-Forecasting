@@ -1,0 +1,617 @@
+{
+  "description": "WP3: baselines under leave-one-wind-out + trajectory-cluster bootstrap CI",
+  "n_samples": 1879,
+  "n_winds": 7,
+  "winds": [
+    -2.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "protocol": {
+    "scale": "global max|G_true| (same as original study)",
+    "seed": 42,
+    "gated_K": 4,
+    "gated_epochs": 600,
+    "gated_lr": 0.005,
+    "mlp_arch": "16-16 ReLU",
+    "bootstrap_B_main": 2000,
+    "bootstrap_B_collapse": 500
+  },
+  "summary": {
+    "raw": {
+      "per_wind_mae": {
+        "-2.0": 41.84,
+        "-1.0": 25.89,
+        "-0.5": 26.4,
+        "0.0": 25.99,
+        "0.5": 23.37,
+        "1.0": 25.88,
+        "2.0": 27.91
+      },
+      "mean_per_wind_mae": 28.18,
+      "pooled_mae": 27.41,
+      "mean_relative_improvement_vs_raw_pct": 0.0,
+      "reduction_of_mean_mae_vs_raw_pct": 0.0
+    },
+    "global_linear": {
+      "per_wind_mae": {
+        "-2.0": 31.68,
+        "-1.0": 18.62,
+        "-0.5": 21.0,
+        "0.0": 20.12,
+        "0.5": 16.99,
+        "1.0": 18.72,
+        "2.0": 20.24
+      },
+      "mean_per_wind_mae": 21.06,
+      "pooled_mae": 20.62,
+      "mean_relative_improvement_vs_raw_pct": 25.4,
+      "reduction_of_mean_mae_vs_raw_pct": 25.3
+    },
+    "mlp_rv_only": {
+      "per_wind_mae": {
+        "-2.0": 31.57,
+        "-1.0": 18.08,
+        "-0.5": 19.49,
+        "0.0": 20.22,
+        "0.5": 16.11,
+        "1.0": 17.3,
+        "2.0": 19.37
+      },
+      "mean_per_wind_mae": 20.3,
+      "pooled_mae": 20.0,
+      "mean_relative_improvement_vs_raw_pct": 28.3,
+      "reduction_of_mean_mae_vs_raw_pct": 28.0
+    },
+    "gated_moe_wind": {
+      "per_wind_mae": {
+        "-2.0": 29.16,
+        "-1.0": 19.94,
+        "-0.5": 17.73,
+        "0.0": 16.3,
+        "0.5": 11.24,
+        "1.0": 13.84,
+        "2.0": 19.48
+      },
+      "mean_per_wind_mae": 18.24,
+      "pooled_mae": 17.75,
+      "mean_relative_improvement_vs_raw_pct": 36.0,
+      "reduction_of_mean_mae_vs_raw_pct": 35.3
+    },
+    "gated_moe_nowind": {
+      "per_wind_mae": {
+        "-2.0": 28.71,
+        "-1.0": 16.26,
+        "-0.5": 19.26,
+        "0.0": 17.38,
+        "0.5": 13.78,
+        "1.0": 13.44,
+        "2.0": 16.75
+      },
+      "mean_per_wind_mae": 17.94,
+      "pooled_mae": 17.69,
+      "mean_relative_improvement_vs_raw_pct": 36.8,
+      "reduction_of_mean_mae_vs_raw_pct": 36.3
+    },
+    "mlp_full": {
+      "per_wind_mae": {
+        "-2.0": 22.07,
+        "-1.0": 17.66,
+        "-0.5": 18.16,
+        "0.0": 16.13,
+        "0.5": 10.51,
+        "1.0": 12.17,
+        "2.0": 15.4
+      },
+      "mean_per_wind_mae": 16.01,
+      "pooled_mae": 16.14,
+      "mean_relative_improvement_vs_raw_pct": 43.0,
+      "reduction_of_mean_mae_vs_raw_pct": 43.2
+    },
+    "rf_full": {
+      "per_wind_mae": {
+        "-2.0": 27.54,
+        "-1.0": 16.19,
+        "-0.5": 16.55,
+        "0.0": 15.74,
+        "0.5": 11.17,
+        "1.0": 11.76,
+        "2.0": 14.19
+      },
+      "mean_per_wind_mae": 16.16,
+      "pooled_mae": 16.04,
+      "mean_relative_improvement_vs_raw_pct": 43.5,
+      "reduction_of_mean_mae_vs_raw_pct": 42.6
+    },
+    "hgb_full": {
+      "per_wind_mae": {
+        "-2.0": 27.63,
+        "-1.0": 17.21,
+        "-0.5": 16.23,
+        "0.0": 16.35,
+        "0.5": 12.5,
+        "1.0": 12.53,
+        "2.0": 13.41
+      },
+      "mean_per_wind_mae": 16.55,
+      "pooled_mae": 16.55,
+      "mean_relative_improvement_vs_raw_pct": 41.9,
+      "reduction_of_mean_mae_vs_raw_pct": 41.3
+    },
+    "mlp_nowind": {
+      "per_wind_mae": {
+        "-2.0": 27.85,
+        "-1.0": 14.56,
+        "-0.5": 18.24,
+        "0.0": 15.89,
+        "0.5": 12.6,
+        "1.0": 12.0,
+        "2.0": 13.96
+      },
+      "mean_per_wind_mae": 16.44,
+      "pooled_mae": 16.26,
+      "mean_relative_improvement_vs_raw_pct": 42.4,
+      "reduction_of_mean_mae_vs_raw_pct": 41.7
+    },
+    "rf_nowind": {
+      "per_wind_mae": {
+        "-2.0": 28.38,
+        "-1.0": 15.34,
+        "-0.5": 17.41,
+        "0.0": 16.59,
+        "0.5": 13.51,
+        "1.0": 12.39,
+        "2.0": 14.08
+      },
+      "mean_per_wind_mae": 16.81,
+      "pooled_mae": 16.69,
+      "mean_relative_improvement_vs_raw_pct": 41.0,
+      "reduction_of_mean_mae_vs_raw_pct": 40.3
+    },
+    "hgb_nowind": {
+      "per_wind_mae": {
+        "-2.0": 29.03,
+        "-1.0": 15.82,
+        "-0.5": 17.53,
+        "0.0": 16.59,
+        "0.5": 14.41,
+        "1.0": 13.01,
+        "2.0": 13.95
+      },
+      "mean_per_wind_mae": 17.19,
+      "pooled_mae": 17.03,
+      "mean_relative_improvement_vs_raw_pct": 39.6,
+      "reduction_of_mean_mae_vs_raw_pct": 39.0
+    },
+    "oracle_per_wind_linear": {
+      "per_wind_mae": {
+        "-2.0": 28.75,
+        "-1.0": 18.92,
+        "-0.5": 20.48,
+        "0.0": 19.03,
+        "0.5": 16.04,
+        "1.0": 17.87,
+        "2.0": 19.92
+      },
+      "mean_per_wind_mae": 20.14,
+      "pooled_mae": 19.77,
+      "mean_relative_improvement_vs_raw_pct": 28.3,
+      "reduction_of_mean_mae_vs_raw_pct": 28.5
+    }
+  },
+  "gated_single_seed_stats": {
+    "0": {
+      "perwind_mean_mae": 18.14,
+      "pooled_mae": 17.67
+    },
+    "1": {
+      "perwind_mean_mae": 18.47,
+      "pooled_mae": 18.05
+    },
+    "2": {
+      "perwind_mean_mae": 18.56,
+      "pooled_mae": 18.08
+    },
+    "3": {
+      "perwind_mean_mae": 18.4,
+      "pooled_mae": 17.73
+    },
+    "4": {
+      "perwind_mean_mae": 18.67,
+      "pooled_mae": 18.1
+    }
+  },
+  "bootstrap_ci": {
+    "raw": {
+      "perwind_mean_mae_ci95": [
+        26.903,
+        29.459
+      ],
+      "pooled_mae_ci95": [
+        26.309,
+        28.511
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        8.896,
+        10.949
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 0.0
+    },
+    "global_linear": {
+      "perwind_mean_mae_ci95": [
+        19.885,
+        22.218
+      ],
+      "pooled_mae_ci95": [
+        19.66,
+        21.519
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        2.076,
+        3.576
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 0.0
+    },
+    "mlp_rv_only": {
+      "perwind_mean_mae_ci95": [
+        19.157,
+        21.475
+      ],
+      "pooled_mae_ci95": [
+        19.029,
+        20.887
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        1.338,
+        2.777
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 0.0
+    },
+    "gated_moe_wind": {
+      "perwind_mean_mae_ci95": [
+        17.263,
+        19.287
+      ],
+      "pooled_mae_ci95": [
+        16.919,
+        18.638
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        0.0,
+        0.0
+      ],
+      "diff_vs_gated_p_two_sided_approx": 2.0,
+      "prob_better_than_gated": 0.0
+    },
+    "gated_moe_nowind": {
+      "perwind_mean_mae_ci95": [
+        16.967,
+        18.921
+      ],
+      "pooled_mae_ci95": [
+        16.854,
+        18.503
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -0.743,
+        0.121
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.154,
+      "prob_better_than_gated": 0.923
+    },
+    "mlp_full": {
+      "perwind_mean_mae_ci95": [
+        15.231,
+        16.859
+      ],
+      "pooled_mae_ci95": [
+        15.412,
+        16.933
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -2.918,
+        -1.51
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 1.0
+    },
+    "rf_full": {
+      "perwind_mean_mae_ci95": [
+        15.174,
+        17.137
+      ],
+      "pooled_mae_ci95": [
+        15.248,
+        16.843
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -2.638,
+        -1.487
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 1.0
+    },
+    "hgb_full": {
+      "perwind_mean_mae_ci95": [
+        15.628,
+        17.505
+      ],
+      "pooled_mae_ci95": [
+        15.748,
+        17.37
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -2.334,
+        -1.052
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 1.0
+    },
+    "mlp_nowind": {
+      "perwind_mean_mae_ci95": [
+        15.528,
+        17.371
+      ],
+      "pooled_mae_ci95": [
+        15.483,
+        17.055
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -2.369,
+        -1.239
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 1.0
+    },
+    "rf_nowind": {
+      "perwind_mean_mae_ci95": [
+        15.832,
+        17.779
+      ],
+      "pooled_mae_ci95": [
+        15.88,
+        17.499
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -2.032,
+        -0.801
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 1.0
+    },
+    "hgb_nowind": {
+      "perwind_mean_mae_ci95": [
+        16.181,
+        18.153
+      ],
+      "pooled_mae_ci95": [
+        16.166,
+        17.863
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        -1.711,
+        -0.357
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.004,
+      "prob_better_than_gated": 0.998
+    },
+    "oracle_per_wind_linear": {
+      "perwind_mean_mae_ci95": [
+        19.102,
+        21.206
+      ],
+      "pooled_mae_ci95": [
+        18.862,
+        20.634
+      ],
+      "diff_vs_gated_perwind_ci95": [
+        1.117,
+        2.705
+      ],
+      "diff_vs_gated_p_two_sided_approx": 0.0,
+      "prob_better_than_gated": 0.0
+    }
+  },
+  "collapse_test": {
+    "metrics": {
+      "G_true": {
+        "n_curves": 214,
+        "inter_curve_MAD_over_median": 0.1131,
+        "pairwise_RMS": 0.2026,
+        "median_curve_at_grid": [
+          1.0,
+          0.9944,
+          0.9849,
+          0.9684,
+          0.9519,
+          0.931,
+          0.9063,
+          0.8737,
+          0.852,
+          0.824,
+          0.8133,
+          0.8058,
+          0.7974,
+          0.7758,
+          0.7491,
+          0.7374,
+          0.7356,
+          0.7281,
+          0.7294,
+          0.7299
+        ]
+      },
+      "G_rv": {
+        "n_curves": 215,
+        "inter_curve_MAD_over_median": 0.1706,
+        "pairwise_RMS": 0.3571,
+        "median_curve_at_grid": [
+          1.0,
+          0.991,
+          0.9773,
+          0.966,
+          0.9512,
+          0.939,
+          0.9145,
+          0.8847,
+          0.8547,
+          0.8351,
+          0.8004,
+          0.7973,
+          0.7949,
+          0.7742,
+          0.7476,
+          0.7316,
+          0.7158,
+          0.7166,
+          0.7166,
+          0.7146
+        ]
+      },
+      "G_gated": {
+        "n_curves": 214,
+        "inter_curve_MAD_over_median": 0.1177,
+        "pairwise_RMS": 0.1982,
+        "median_curve_at_grid": [
+          1.0,
+          0.9888,
+          0.9703,
+          0.9572,
+          0.9456,
+          0.9314,
+          0.901,
+          0.8804,
+          0.8538,
+          0.8277,
+          0.8156,
+          0.7997,
+          0.7842,
+          0.7701,
+          0.7588,
+          0.7454,
+          0.7345,
+          0.7335,
+          0.7318,
+          0.732
+        ]
+      },
+      "G_rf": {
+        "n_curves": 214,
+        "inter_curve_MAD_over_median": 0.122,
+        "pairwise_RMS": 0.1951,
+        "median_curve_at_grid": [
+          1.0,
+          0.9922,
+          0.9803,
+          0.9664,
+          0.9516,
+          0.9346,
+          0.897,
+          0.8734,
+          0.8485,
+          0.8171,
+          0.8043,
+          0.7931,
+          0.7754,
+          0.7623,
+          0.755,
+          0.7414,
+          0.7285,
+          0.7285,
+          0.7255,
+          0.7255
+        ]
+      },
+      "G_hgb": {
+        "n_curves": 214,
+        "inter_curve_MAD_over_median": 0.1156,
+        "pairwise_RMS": 0.1918,
+        "median_curve_at_grid": [
+          1.0,
+          0.9907,
+          0.9775,
+          0.9612,
+          0.9418,
+          0.9241,
+          0.8911,
+          0.865,
+          0.8525,
+          0.8193,
+          0.7956,
+          0.7877,
+          0.7747,
+          0.7597,
+          0.7511,
+          0.7374,
+          0.7264,
+          0.7322,
+          0.7288,
+          0.7255
+        ]
+      }
+    },
+    "bootstrap_B": 500,
+    "metric_definition": "inter_curve_MAD_over_median = median_i(median_grid |V_i(t*)-median_i V_i(t*)|) / median_grid(median_i V_i(t*)); pairwise_RMS = RMS over all curve pairs and t* grid",
+    "G_gated_vs_raw": {
+      "spread_improvement_pct_ci95": [
+        11.75,
+        45.2
+      ],
+      "spread_minus_true_ci95": [
+        -0.0303,
+        0.0334
+      ],
+      "pairwise_rms_ci95": [
+        0.1822,
+        0.2133
+      ],
+      "pairwise_rms_improvement_pct_ci95": [
+        16.52,
+        62.76
+      ]
+    },
+    "G_rf_vs_raw": {
+      "spread_improvement_pct_ci95": [
+        9.03,
+        40.71
+      ],
+      "spread_minus_true_ci95": [
+        -0.0219,
+        0.0355
+      ],
+      "pairwise_rms_ci95": [
+        0.1811,
+        0.2082
+      ],
+      "pairwise_rms_improvement_pct_ci95": [
+        17.14,
+        63.2
+      ]
+    },
+    "G_hgb_vs_raw": {
+      "spread_improvement_pct_ci95": [
+        13.06,
+        42.94
+      ],
+      "spread_minus_true_ci95": [
+        -0.0268,
+        0.0276
+      ],
+      "pairwise_rms_ci95": [
+        0.1777,
+        0.2027
+      ],
+      "pairwise_rms_improvement_pct_ci95": [
+        19.2,
+        64.23
+      ]
+    }
+  }
+}

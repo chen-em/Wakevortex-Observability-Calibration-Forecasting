@@ -1,0 +1,38 @@
+{
+  "ABLATION": {
+    "MIN_POINTS": 6,
+    "MIN_SEG": 3,
+    "TSTAR_MAX": 4.0,
+    "AGE_MAX_S": 250.0
+  },
+  "n_curves": 957,
+  "tstar_max_median": 2.337,
+  "two_stage_better_rss_frac": 1.0,
+  "two_stage_better_aicc_frac": 0.696,
+  "delta_aicc_median": -8.065,
+  "steeper_after_breakpoint_frac": 0.739,
+  "breakpoint_tc_median": 1.098,
+  "by_coverage_bin": {
+    "t*<1.5": {
+      "n": 238,
+      "two_stage_aicc_frac": 0.206,
+      "delta_aicc_med": 10.64
+    },
+    "1.5-2": {
+      "n": 144,
+      "two_stage_aicc_frac": 0.764,
+      "delta_aicc_med": -8.02
+    },
+    "2-3": {
+      "n": 251,
+      "two_stage_aicc_frac": 0.853,
+      "delta_aicc_med": -11.36
+    },
+    ">3": {
+      "n": 324,
+      "two_stage_aicc_frac": 0.904,
+      "delta_aicc_med": -17.07
+    }
+  },
+  "conclusion": "\u4e24\u9636\u6bb5\u5728\u5b8c\u6574\u8986\u76d6\u6570\u636e\u4e0a\u5360\u4f18"
+}

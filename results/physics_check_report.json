@@ -1,0 +1,77 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "ABLATION": {
+    "DEVICE": "auto",
+    "G0": 433.9,
+    "N_EXPERTS": 4,
+    "EPOCHS": 600,
+    "LR": 0.005,
+    "LEAVE_ONE_WIND_OUT": true
+  },
+  "n_samples": 3522,
+  "P1_kj_upper_bound": {
+    "raw": {
+      "violation_pct": 15.33,
+      "mean_ratio": 0.845
+    },
+    "linear": {
+      "violation_pct": 4.46,
+      "mean_ratio": 0.799
+    },
+    "gated": {
+      "violation_pct": 3.55,
+      "mean_ratio": 0.797
+    },
+    "true": {
+      "violation_pct": 4.34,
+      "mean_ratio": 0.799
+    }
+  },
+  "P2_decay_monotonicity": {
+    "raw": {
+      "spearman_rho": -0.814,
+      "p": 0.0
+    },
+    "linear": {
+      "spearman_rho": -0.815,
+      "p": 0.0
+    },
+    "gated": {
+      "spearman_rho": -0.922,
+      "p": 0.0
+    },
+    "true": {
+      "spearman_rho": -0.895,
+      "p": 0.0
+    }
+  },
+  "P3_bh_peak_velocity": {
+    "raw": {
+      "vmax_mae": 0.569,
+      "vmax_rmse": 0.834,
+      "vmax_mean": 7.34
+    },
+    "linear": {
+      "vmax_mae": 0.416,
+      "vmax_rmse": 0.688,
+      "vmax_mean": 6.92
+    },
+    "gated": {
+      "vmax_mae": 0.313,
+      "vmax_rmse": 0.481,
+      "vmax_mean": 6.96
+    }
+  },
+  "circ_mae": {
+    "raw": 29.02,
+    "linear": 20.92,
+    "gated": 16.69
+  },
+  "verdict": {
+    "P1_gated_better": true,
+    "P2_gated_better": true,
+    "P3_gated_better": true,
+    "all_physical_checks_pass": true
+  }
+}

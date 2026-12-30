@@ -1,0 +1,106 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "ABLATION": {
+    "DEVICE": "auto",
+    "CR_MODEL": "linear",
+    "CORRECTOR": "linear",
+    "N_EXPERTS": 4,
+    "LEAVE_ONE_WIND_OUT": true,
+    "EPOCHS": 500,
+    "LR": 0.002,
+    "RV_VARIANT": "conv"
+  },
+  "n_samples": 3524,
+  "n_winds": 7,
+  "per_wind": {
+    "-2.0": {
+      "n_test": 268,
+      "G_raw_mae": 39.83,
+      "G_corrected_mae": 29.24,
+      "G_improve_pct": 26.6,
+      "cr_age_only_mae": 3.606,
+      "cr_raw_mae": 1.715,
+      "cr_corrected_mae": 1.635,
+      "cr_oracle_mae": 1.905,
+      "cr_improve_pct": 4.6
+    },
+    "-1.0": {
+      "n_test": 501,
+      "G_raw_mae": 28.21,
+      "G_corrected_mae": 18.93,
+      "G_improve_pct": 32.9,
+      "cr_age_only_mae": 0.962,
+      "cr_raw_mae": 0.955,
+      "cr_corrected_mae": 0.972,
+      "cr_oracle_mae": 0.96,
+      "cr_improve_pct": -1.7
+    },
+    "-0.5": {
+      "n_test": 469,
+      "G_raw_mae": 27.07,
+      "G_corrected_mae": 19.74,
+      "G_improve_pct": 27.1,
+      "cr_age_only_mae": 0.957,
+      "cr_raw_mae": 1.136,
+      "cr_corrected_mae": 1.071,
+      "cr_oracle_mae": 1.09,
+      "cr_improve_pct": 5.7
+    },
+    "-0.0": {
+      "n_test": 955,
+      "G_raw_mae": 27.52,
+      "G_corrected_mae": 19.25,
+      "G_improve_pct": 30.0,
+      "cr_age_only_mae": 1.428,
+      "cr_raw_mae": 0.921,
+      "cr_corrected_mae": 0.898,
+      "cr_oracle_mae": 0.867,
+      "cr_improve_pct": 2.5
+    },
+    "0.5": {
+      "n_test": 488,
+      "G_raw_mae": 26.18,
+      "G_corrected_mae": 20.03,
+      "G_improve_pct": 23.5,
+      "cr_age_only_mae": 0.954,
+      "cr_raw_mae": 0.91,
+      "cr_corrected_mae": 0.952,
+      "cr_oracle_mae": 0.934,
+      "cr_improve_pct": -4.6
+    },
+    "1.0": {
+      "n_test": 545,
+      "G_raw_mae": 28.14,
+      "G_corrected_mae": 20.71,
+      "G_improve_pct": 26.4,
+      "cr_age_only_mae": 1.745,
+      "cr_raw_mae": 1.091,
+      "cr_corrected_mae": 1.019,
+      "cr_oracle_mae": 1.014,
+      "cr_improve_pct": 6.6
+    },
+    "2.0": {
+      "n_test": 298,
+      "G_raw_mae": 35.11,
+      "G_corrected_mae": 26.15,
+      "G_improve_pct": 25.5,
+      "cr_age_only_mae": 1.661,
+      "cr_raw_mae": 1.595,
+      "cr_corrected_mae": 1.59,
+      "cr_oracle_mae": 1.486,
+      "cr_improve_pct": 0.3
+    }
+  },
+  "summary": {
+    "mean_G_raw_mae": 30.29,
+    "mean_G_corrected_mae": 22.01,
+    "mean_G_improve_pct": 27.4,
+    "mean_cr_age_only_mae": 1.616,
+    "mean_cr_raw_mae": 1.189,
+    "mean_cr_corrected_mae": 1.162,
+    "mean_cr_oracle_mae": 1.179,
+    "mean_cr_improve_pct": 1.9,
+    "cr_corrected_better_all_winds": false
+  }
+}

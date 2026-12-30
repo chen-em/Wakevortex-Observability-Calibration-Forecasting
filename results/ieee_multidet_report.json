@@ -1,0 +1,15 @@
+{
+  "n_scans": 113,
+  "n_scans_with_detection": 54,
+  "scan_detection_rate": 0.478,
+  "n_total_vortices": 160,
+  "avg_vortices_per_detected_scan": 2.96,
+  "asym_median": 0.467,
+  "asym_lt0.5_frac": 0.537,
+  "config": {
+    "sigma": 0.6,
+    "snr_thr": 1.5,
+    "min_strength": 0.3,
+    "max_vortices_per_scan": 3
+  }
+}

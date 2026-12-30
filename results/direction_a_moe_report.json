@@ -1,0 +1,79 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "ABLATION": {
+    "DEVICE": "auto",
+    "N_EXPERTS": 4,
+    "GATE_USES_WIND": true,
+    "EPOCHS": 600,
+    "LR": 0.005,
+    "TARGET": "G_515",
+    "RV_VARIANT": "conv"
+  },
+  "summary": {
+    "n_experts": 4,
+    "gate_uses_wind": true,
+    "per_wind": {
+      "-2.0": {
+        "n_test": 189,
+        "raw": 41.84,
+        "global_linear": 31.68,
+        "gated_experts": 27.06,
+        "oracle_per_wind": 28.75,
+        "gated_vs_linear_pct": 14.6
+      },
+      "-1.0": {
+        "n_test": 333,
+        "raw": 25.89,
+        "global_linear": 18.62,
+        "gated_experts": 20.29,
+        "oracle_per_wind": 18.92,
+        "gated_vs_linear_pct": -9.0
+      },
+      "-0.5": {
+        "n_test": 282,
+        "raw": 26.4,
+        "global_linear": 21.0,
+        "gated_experts": 17.83,
+        "oracle_per_wind": 20.48,
+        "gated_vs_linear_pct": 15.1
+      },
+      "0.0": {
+        "n_test": 528,
+        "raw": 25.99,
+        "global_linear": 20.12,
+        "gated_experts": 16.54,
+        "oracle_per_wind": 19.03,
+        "gated_vs_linear_pct": 17.8
+      },
+      "0.5": {
+        "n_test": 228,
+        "raw": 23.37,
+        "global_linear": 16.99,
+        "gated_experts": 11.88,
+        "oracle_per_wind": 16.04,
+        "gated_vs_linear_pct": 30.1
+      },
+      "1.0": {
+        "n_test": 210,
+        "raw": 25.88,
+        "global_linear": 18.72,
+        "gated_experts": 14.33,
+        "oracle_per_wind": 17.87,
+        "gated_vs_linear_pct": 23.5
+      },
+      "2.0": {
+        "n_test": 109,
+        "raw": 27.91,
+        "global_linear": 20.24,
+        "gated_experts": 18.98,
+        "oracle_per_wind": 19.92,
+        "gated_vs_linear_pct": 6.2
+      }
+    },
+    "mean_global_linear_mae": 21.05,
+    "mean_gated_mae": 18.13,
+    "mean_extra_improvement_pct": 14.0,
+    "gated_beats_linear_in_all": false
+  }
+}

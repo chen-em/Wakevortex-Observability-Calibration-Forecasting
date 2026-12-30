@@ -1,0 +1,100 @@
+{
+  "ABLATION": {
+    "SIGMA": 0.6,
+    "PEAK_THR": 0.05,
+    "MIN_SEP": 3,
+    "MAX_SEP": 25,
+    "STRENGTH_GRID": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "ASYM_GRID": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.8
+    ],
+    "MAX_SCAN_W": 936,
+    "MAX_SCAN_POS": 400
+  },
+  "n_W_scans": 936,
+  "n_pos_scans": 400,
+  "W_loose_detected_scans": 0,
+  "pos_loose_detected_scans": 400,
+  "n_W_candidates": 0,
+  "n_pos_candidates": 1591,
+  "W_strength_median": null,
+  "pos_strength_median": 6.568,
+  "W_asym_median": null,
+  "pos_asym_median": 0.3066,
+  "strength_ablation": [
+    {
+      "strength_thr": 0.05,
+      "W_voxel_frac": 0.0,
+      "pos_voxel_frac": 1.0,
+      "W_scan_false_positive": 0
+    },
+    {
+      "strength_thr": 0.1,
+      "W_voxel_frac": 0.0,
+      "pos_voxel_frac": 1.0,
+      "W_scan_false_positive": 0
+    },
+    {
+      "strength_thr": 0.2,
+      "W_voxel_frac": 0.0,
+      "pos_voxel_frac": 0.9874,
+      "W_scan_false_positive": 0
+    },
+    {
+      "strength_thr": 0.3,
+      "W_voxel_frac": 0.0,
+      "pos_voxel_frac": 0.978,
+      "W_scan_false_positive": 0
+    },
+    {
+      "strength_thr": 0.5,
+      "W_voxel_frac": 0.0,
+      "pos_voxel_frac": 0.9378,
+      "W_scan_false_positive": 0
+    }
+  ],
+  "asym_ablation": [
+    {
+      "asym_thr": 0.2,
+      "W_pass": 0.0,
+      "pos_pass": 0.2319
+    },
+    {
+      "asym_thr": 0.3,
+      "W_pass": 0.0,
+      "pos_pass": 0.4802
+    },
+    {
+      "asym_thr": 0.4,
+      "W_pass": 0.0,
+      "pos_pass": 0.6694
+    },
+    {
+      "asym_thr": 0.5,
+      "W_pass": 0.0,
+      "pos_pass": 0.748
+    },
+    {
+      "asym_thr": 0.6,
+      "W_pass": 0.0,
+      "pos_pass": 0.7964
+    },
+    {
+      "asym_thr": 0.8,
+      "W_pass": 0.0,
+      "pos_pass": 0.8982
+    }
+  ],
+  "key_finding": "W 假阳性为 0 主要由 strength 门限决定，与 asym 无关"
+}
